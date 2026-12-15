@@ -15,8 +15,8 @@ export const site = {
     ),
     /* Add a portrait to switch the hero from the placeholder to a real photo.
        Set gazeBase to a folder with center.webp + the eight direction images. */
-    photo: undefined as string | undefined,
-    gazeBase: undefined as string | undefined,
+    photo: "/image/gaze/center.webp" as string | undefined,
+    gazeBase: "/image/gaze" as string | undefined,
     email: "ardhiamin08@gmail.com",
     github: "https://github.com/Pickle08",
     githubHandle: "@Pickle08",
